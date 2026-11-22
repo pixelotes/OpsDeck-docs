@@ -14,7 +14,7 @@ The sync is under **Settings → Jira Assets Sync** and requires write access to
 
 The sync uses the credentials of the **Atlassian API connector** (see [API Connectors](connectors.md)): the site URL, an email and an API token. The account needs read access to the Assets object schemas you want to import.
 
-- The site URL must be `https://<your-site>.atlassian.net`.
+- The site URL follows the connector's rules: `https://<your-site>.atlassian.net`, or a host listed in `ATLASSIAN_ALLOWED_HOSTS` (see [API Connectors](connectors.md#atlassian-site-url)).
 - OpsDeck reads the Assets workspace ID from the site, then queries the Assets REST API at `https://api.atlassian.com/jsm/assets/workspace/<id>/v1`.
 
 ## Profiles
